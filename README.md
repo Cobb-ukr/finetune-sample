@@ -1,0 +1,1 @@
+required libraries are updated in the requirements.txt file. (conda environment is no longer needed for the specific version of torch & pip)
